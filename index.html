@@ -1,2 +1,112 @@
-<h1>Hello GitHub!</h1>
-<p>Una ko nga website!</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julios Buizon | Personal Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#FFF8F0] text-[#2B1D14]">
+
+<header class="sticky top-0 bg-[#FFF8F0]/95 border-b border-orange-200 z-50">
+  <nav class="max-w-6xl mx-auto flex justify-between items-center px-4 py-4">
+    <a href="#" class="font-bold text-xl">Julios<span class="text-orange-700">.</span></a>
+    <div class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects"> My Projects
+My Hobbies Ko</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <p class="text-orange-700 font-bold tracking-wide">HELLO, AKO SI</p>
+    <h1 class="text-4xl md:text-6xl font-black leading-tight mt-2">Julios Buizon</h1>
+    <p class="text-lg md:text-xl mt-4 text-stone-600">Filamer Christian University student from Roxas City. Mahiyain sa personal, pero seryoso sa pagluto, basketball, kag paghimo sang website.</p>
+    <div class="flex gap-3 mt-6">
+      <a href="#projects" class="bg-orange-700 text-white px-5 py-3 rounded-full font-semibold">Tan-awa Projects Ko</a>
+      <a href="#contact" class="border border-orange-700 text-orange-700 px-5 py-3 rounded-full font-semibold">Contact</a>
+    </div>
+  </div>
+  <div>
+    <img src="images/profile.jpg" alt="Professional profile photo of Julios Buizon" class="w-full max-w-sm mx-auto rounded-3xl object-cover aspect-[4/5] border-4 border-white shadow-xl">
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 py-10">
+  <h2 class="text-3xl font-bold">Video Introduction</h2>
+  <p class="text-stone-600 mt-2">30 seconds lang - kilalaha ko kag ang project ko.</p>
+  <video controls class="w-full max-w-3xl mt-4 rounded-2xl bg-black">
+    <source src="images/intro.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section id="about" class="max-w-6xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-bold">About Me</h2>
+  <p class="mt-4 leading-relaxed text-stone-700">Taga-Roxas City ako kag estudyante sang Filamer Christian University. Sa totoo lang, mahiyain ako. Hindi ako yung tipo nga maingay sa klase, pero pag kilala mo na ako, madaldal din ako.</p>
+  <p class="mt-3 leading-relaxed text-stone-700">Nagsulod ako sa tech kay gusto ko mahibal-an kung paano gid man ginahimo ang mga website nga ginagamit ko adlaw-adlaw. Sa umpisa, budlay - pareho sang pag-push sa GitHub nga nag-loop pa. Pero pag natapos ko, nabatyagan ko nga kaya ko gali.</p>
+  <h3 class="font-bold text-xl mt-8">Mga Hobbies Ko</h3>
+  <div class="grid md:grid-cols-4 gap-4 mt-4">
+    <div class="bg-white p-4 rounded-2xl shadow-sm"><h4 class="font-bold">🍳 Magluto</h4><p class="text-sm text-stone-600 mt-1">Paborito ko magluto sa balay. Para sa aking Pamilya, pareho lang sa coding - kung hindi mo sundin ang steps, palpak.</p></div>
+    <div class="bg-white p-4 rounded-2xl shadow-sm"><h4 class="font-bold">🏀 Basketball</h4><p class="text-sm text-stone-600 mt-1">Dito ako naglalabas ng energy. Hindi ako magaling magsalita, pero sa court, dito ko nilalabas kung sino ako..</p></div>
+    <div class="bg-white p-4 rounded-2xl shadow-sm"><h4 class="font-bold">🎮 Online Games</h4><p class="text-sm text-stone-600 mt-1">Pang-relax ko pagkatapos mag-aral. Dito rin ako natututo mag-teamwork kahit mahiyain ako.</p></div>
+    <div class="bg-white p-4 rounded-2xl shadow-sm"><h4 class="font-bold">🧹 Manglinis ng Bahay</h4><p class="text-sm text-stone-600 mt-1">Gusto ko malinis. Ganon din sa code ko - ayoko ng magulo. Gusto ko malinis tignan.</p></div>
+  </div>
+  <p class="mt-6 italic border-l-4 border-orange-700 pl-4">"Mahiyain ako, pero pagdating sa ginagawa ko - luto, laro, o code - seryoso ako."</p>
+</section>
+
+<section id="skills" class="max-w-6xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-bold">Skills / Tools</h2>
+  <div class="grid md:grid-cols-3 gap-4 mt-6">
+    <div class="bg-white p-5 rounded-2xl shadow-sm"><h3 class="font-bold">Front-end</h3><p class="text-stone-600 mt-2">HTML, Tailwind CSS, Responsive Design</p></div>
+    <div class="bg-white p-5 rounded-2xl shadow-sm"><h3 class="font-bold">Tools</h3><p class="text-stone-600 mt-2">VS Code, Git, GitHub, Vercel</p></div>
+    <div class="bg-white p-5 rounded-2xl shadow-sm"><h3 class="font-bold">Gina-learn Ko Pa</h3><p class="text-stone-600 mt-2">Basic JavaScript, UI Layout, Git Workflow</p></div>
+  </div>
+</section>
+<section id="kaya-ko" class="max-w-6xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-bold">Ano ang Kaya Ko Ubrahon?</h2>
+  <p class="mt-2 text-gray-600">Kung i-hire mo ako, amo ni ang kaya ko himuon para sa imo:</p>
+  <div class="grid md:grid-cols-2 gap-4 mt-6">
+    <div class="bg-white p-5 rounded-2xl shadow-sm">✅ <b>Kaya ko mag-himo sang simple nga personal website</b> gamit HTML kag Tailwind CSS</div>
+    <div class="bg-white p-5 rounded-2xl shadow-sm">✅ <b>Kaya ko mag-upload kag mag-manage sang project</b> sa GitHub kag Vercel</div>
+    <div class="bg-white p-5 rounded-2xl shadow-sm">✅ <b>Kaya ko mag-himo sang malinis kag responsive nga layout</b> para sa cellphone kag laptop</div>
+    <div class="bg-white p-5 rounded-2xl shadow-sm">✅ <b>Seryoso ako mag-obra</b> kag gusto ko pa magtuon sang JavaScript</div>
+  </div>
+</section>
+
+<section id="projects" class="max-w-6xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-bold"> My Projects
+My Hobbies Ko</h2>
+  <div class="grid md:grid-cols-3 gap-5 mt-6">
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm">
+      <video controls class="w-full h-44 object-cover"><source src="images/motor.mp4" type="video/mp4"></video>
+      <div class="p-5"><h3 class="font-bold text-lg">My First Motor</h3><p class="text-sm text-stone-600 mt-1">Role: Solo • Tools: HTML, Tailwind</p><p class="mt-2 text-stone-700">Ini ang una ko nga motor. Diri ko natun-an mag-drive kag maghalong sa dalan. Hindi man siya brand new, pero proud gid ko kay ako gid ang naga-alaga kag naga-maintain sini. Gusto ko mag-lagaw upod sini sa Iloilo upod ang mga friends ko.</p></div>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm">
+      <img src="images/luto.jpg" alt="Ako nga ga-luto" class="w-full h-44 object-cover">
+      <div class="p-5"><h3 class="font-bold text-lg">Niluto ko</h3><p class="text-sm text-stone-600 mt-1">Role: Solo • Tools: HTML, Tailwind</p><p class="mt-2 text-stone-700">Hindi ako chef, pero ganahan gid ko magluto. Diri ko ginbutang ang mga luto nga natun-an ko sa balay. Simple lang sila pero luto gid nga may pagpalangga. Kung gutom ka na, ako na bahala magluto!</p></div>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm">
+<video controls class="w-full h-44 object-cover"><source src="images/basketball.mp4" type="video/mp4"></video>
+      <div class="p-5"><h3 class="font-bold text-lg">Basketball</h3><p class="text-sm text-stone-600 mt-1">Role: Solo • Tools: HTML, Tailwind</p><p class="mt-2 text-stone-700">Basketball ang isa sa mga paborito ko nga hampang. Hindi ako pinaka-maayo maghampang, pero ganahan gid ko mag-upod sa mga friends ko sa court. Diri ko natun-an nga mag-teamwork kag hindi mag-give up bisan perdi na.</p></div>
+    </article>
+  </div>
+</section>
+
+<footer id="contact" class="bg-[#2B1D14] text-white mt-10">
+  <section class="max-w-6xl mx-auto px-4 py-12 text-center">
+    <h2 class="text-3xl font-bold">Contact</h2>
+    <p class="mt-3 text-stone-300">Gusto mo mag-storya? Message mo lang ako.</p>
+    <p class="mt-4 font-semibold">Email: juliosbuizon51@gmail.com</p>
+    <p class="text-stone-400 text-sm mt-2">GitHub: github.com/juliosbuizon51-del</p>
+    <p class="mt-6 text-sm text-stone-400">Salamat sa pagbisita sa portfolio ko. - Julios</p>
+  </section>
+</footer>
+
+</body>
+</html><h1>Hello 
+
+
